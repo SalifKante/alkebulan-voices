@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --color-alkebulan-red: #790A09;
+  --color-alkebulan-red-dark: #5A0707;
+  --color-alkebulan-green: #265701;
+  --color-alkebulan-green-light: #3A7A10;
+  --color-alkebulan-gold: #C38002;
+  --color-alkebulan-gold-light: #FDF3E0;
+  --color-alkebulan-black: #000000;
+  --color-alkebulan-charcoal: #1A1A1A;
+  --color-alkebulan-white: #FFFFFF;
+  --color-alkebulan-cream: #FAF7F2;
+  --color-alkebulan-gray: #6B7280;
+  --color-alkebulan-gray-light: #E5E7EB;
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Source Sans 3", sans-serif;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  color: var(--color-alkebulan-black);
+  background-color: var(--color-alkebulan-cream);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+h1, h2, h3, h4, h5, h6 { font-family: var(--font-heading); }
+
+.gold-underline { position: relative; display: inline-block; }
+.gold-underline::after {
+  content: ''; position: absolute; bottom: -6px; left: 0;
+  width: 60px; height: 3px; background-color: var(--color-alkebulan-gold); border-radius: 2px;
+}
+
+.reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--color-alkebulan-cream); }
+::-webkit-scrollbar-thumb { background: var(--color-alkebulan-gold); border-radius: 4px; }
+
+.nav-link { position: relative; transition: color 0.3s ease; }
+.nav-link::after {
+  content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px;
+  background-color: var(--color-alkebulan-gold); transition: width 0.3s ease;
+}
+.nav-link:hover::after, .nav-link.active::after { width: 100%; }
+
+.card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+.card-hover:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(0,0,0,0.1); }
+
+.hero-pattern {
+  background-image:
+    radial-gradient(circle at 20% 80%, rgba(195,128,2,0.08) 0%, transparent 50%),
+    radial-gradient(circle at 80% 20%, rgba(38,87,1,0.06) 0%, transparent 50%),
+    radial-gradient(circle at 50% 50%, rgba(121,10,9,0.04) 0%, transparent 70%);
+}
+
+.kente-border {
+  background: repeating-linear-gradient(90deg,
+    var(--color-alkebulan-red) 0px, var(--color-alkebulan-red) 8px,
+    var(--color-alkebulan-gold) 8px, var(--color-alkebulan-gold) 16px,
+    var(--color-alkebulan-green) 16px, var(--color-alkebulan-green) 24px,
+    var(--color-alkebulan-gold) 24px, var(--color-alkebulan-gold) 32px
+  );
+  height: 4px;
+}
