@@ -1,11 +1,10 @@
 import { useState, useMemo } from 'react';
 import { useScrollReveal } from '../hooks/useScrollReveal';
-import SectionHeader from '../components/common/SectionHeader';
 import StoryCard from '../components/common/StoryCard';
 import FilterBar from '../components/common/FilterBar';
 import { stories, storyCategories } from '../data/placeholder';
 
-export default function Stories() {
+export default function DiasporaVoices() {
   const revealRef = useScrollReveal();
   const [activeCategory, setActiveCategory] = useState('All');
 
@@ -26,10 +25,10 @@ export default function Stories() {
         </div>
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">
-            Stories & <span className="text-alkebulan-gold">Narratives</span>
+            Voices of the <span className="text-alkebulan-gold">Diaspora</span>
           </h1>
           <p className="text-lg text-gray-300 max-w-2xl mx-auto leading-relaxed">
-            Articles, community narratives, success stories, and editorial features from across the continent and diaspora.
+            Connecting Africans across the globe and amplifying the stories, impact, and contributions of the diaspora.
           </p>
         </div>
       </section>
@@ -69,10 +68,10 @@ export default function Stories() {
 
           {/* Pagination placeholder */}
           <div className="flex justify-center gap-2 mt-12 reveal">
-            <button className="w-10 h-10 rounded-lg bg-alkebulan-green text-white font-medium text-sm">1</button>
-            <button className="w-10 h-10 rounded-lg bg-white border border-alkebulan-gray-light text-alkebulan-gray hover:border-alkebulan-green text-sm">2</button>
-            <button className="w-10 h-10 rounded-lg bg-white border border-alkebulan-gray-light text-alkebulan-gray hover:border-alkebulan-green text-sm">3</button>
-            <button className="w-10 h-10 rounded-lg bg-white border border-alkebulan-gray-light text-alkebulan-gray hover:border-alkebulan-green text-sm">→</button>
+            <button className="w-11 h-11 rounded-lg bg-alkebulan-green text-white font-medium text-sm">1</button>
+            <button className="w-11 h-11 rounded-lg bg-white border border-alkebulan-gray-light text-alkebulan-gray hover:border-alkebulan-green text-sm">2</button>
+            <button className="w-11 h-11 rounded-lg bg-white border border-alkebulan-gray-light text-alkebulan-gray hover:border-alkebulan-green text-sm">3</button>
+            <button className="w-11 h-11 rounded-lg bg-white border border-alkebulan-gray-light text-alkebulan-gray hover:border-alkebulan-green text-sm">→</button>
           </div>
         </div>
       </section>

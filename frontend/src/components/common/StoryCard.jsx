@@ -42,7 +42,7 @@ export default function StoryCard({ story, featured = false }) {
           </p>
         </div>
         <div className="flex items-center justify-between text-xs text-alkebulan-gray">
-          <span className="font-medium">{story.author}</span>
+          <span className="font-medium text-xs sm:text-sm">{story.author}</span>
           <div className="flex items-center gap-3">
             <span>{new Date(story.date).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}</span>
             <span>·</span>

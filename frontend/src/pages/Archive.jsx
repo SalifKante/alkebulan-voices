@@ -5,7 +5,7 @@ import EventCard from '../components/common/EventCard';
 import Button from '../components/common/Button';
 import { communityEvents } from '../data/placeholder';
 
-export default function Community() {
+export default function Archive() {
   const revealRef = useScrollReveal();
   const [email, setEmail] = useState('');
   const [subscribed, setSubscribed] = useState(false);
@@ -28,10 +28,10 @@ export default function Community() {
         </div>
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">
-            Our <span className="text-alkebulan-green">Community</span>
+            Archive & <span className="text-alkebulan-gold">Library</span>
           </h1>
           <p className="text-lg text-gray-300 max-w-2xl mx-auto leading-relaxed">
-            A space for connection, collaboration, and engagement — bringing together the African continent and its global diaspora.
+            Preserving knowledge, conversations, and resources for future generations — a living library for the African continent and its global diaspora.
           </p>
         </div>
       </section>
@@ -129,9 +129,9 @@ export default function Community() {
           </h2>
           <div className="h-1 w-16 rounded-full bg-alkebulan-gold mx-auto mb-6" />
           <p className="text-alkebulan-gray text-lg mb-8 max-w-2xl mx-auto">
-            Are you an organization, institution, or individual looking to partner with Alkebulan Voices? We'd love to hear from you.
+            Are you an organization, institution, or individual looking to partner with Alkébulan Voices? We'd love to hear from you.
           </p>
-          <Button to="/contact" variant="secondary" size="lg">
+          <Button to="/get-involved" variant="secondary" size="lg">
             Get in Touch
           </Button>
         </div>

@@ -29,7 +29,7 @@ export default function EventCard({ event }) {
             {event.type}
           </span>
         </div>
-        <p className="text-xs text-alkebulan-gold font-medium mb-1.5">{event.location}</p>
+        <p className="text-xs sm:text-sm text-alkebulan-gold font-medium mb-1.5">{event.location}</p>
         <p className="text-sm text-alkebulan-gray line-clamp-2">{event.description}</p>
       </div>
     </div>

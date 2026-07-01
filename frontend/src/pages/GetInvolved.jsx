@@ -4,7 +4,7 @@ import Button from '../components/common/Button';
 
 const initialForm = { name: '', email: '', subject: '', type: 'general', message: '' };
 
-export default function Contact() {
+export default function GetInvolved() {
   const revealRef = useScrollReveal();
   const [form, setForm] = useState(initialForm);
   const [errors, setErrors] = useState({});
@@ -51,10 +51,10 @@ export default function Contact() {
         </div>
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">
-            Get in <span className="text-alkebulan-gold">Touch</span>
+            Get <span className="text-alkebulan-gold">Involved</span>
           </h1>
           <p className="text-lg text-gray-300 max-w-2xl mx-auto leading-relaxed">
-            Have a question, story to share, or partnership idea? We'd love to hear from you.
+            Join the movement. Your voice matters — whether as a researcher, storyteller, or community member. We'd love to hear from you.
           </p>
         </div>
       </section>
@@ -90,12 +90,12 @@ export default function Contact() {
                       <div>
                         <label className="block text-sm font-medium text-alkebulan-black mb-1.5">Name</label>
                         <input name="name" value={form.name} onChange={handleChange} placeholder="Your name" className={inputClass('name')} />
-                        {errors.name && <p className="text-xs text-alkebulan-red mt-1">{errors.name}</p>}
+                        {errors.name && <p className="text-xs sm:text-sm text-alkebulan-red mt-1">{errors.name}</p>}
                       </div>
                       <div>
                         <label className="block text-sm font-medium text-alkebulan-black mb-1.5">Email</label>
                         <input name="email" type="email" value={form.email} onChange={handleChange} placeholder="you@example.com" className={inputClass('email')} />
-                        {errors.email && <p className="text-xs text-alkebulan-red mt-1">{errors.email}</p>}
+                        {errors.email && <p className="text-xs sm:text-sm text-alkebulan-red mt-1">{errors.email}</p>}
                       </div>
                     </div>
 
@@ -113,7 +113,7 @@ export default function Contact() {
                     <div>
                       <label className="block text-sm font-medium text-alkebulan-black mb-1.5">Subject</label>
                       <input name="subject" value={form.subject} onChange={handleChange} placeholder="What's this about?" className={inputClass('subject')} />
-                      {errors.subject && <p className="text-xs text-alkebulan-red mt-1">{errors.subject}</p>}
+                      {errors.subject && <p className="text-xs sm:text-sm text-alkebulan-red mt-1">{errors.subject}</p>}
                     </div>
 
                     <div>
@@ -126,7 +126,7 @@ export default function Contact() {
                         placeholder="Tell us more..."
                         className={inputClass('message')}
                       />
-                      {errors.message && <p className="text-xs text-alkebulan-red mt-1">{errors.message}</p>}
+                      {errors.message && <p className="text-xs sm:text-sm text-alkebulan-red mt-1">{errors.message}</p>}
                     </div>
 
                     <Button variant="secondary" size="lg" className="w-full" onClick={handleSubmit}>
@@ -145,9 +145,9 @@ export default function Contact() {
                 <div className="space-y-4">
                   {[
                     { platform: 'Twitter / X', handle: '@AlkebulanVoices', icon: '𝕏' },
-                    { platform: 'LinkedIn', handle: 'Alkebulan Voices', icon: 'in' },
+                    { platform: 'LinkedIn', handle: 'Alkébulan Voices', icon: 'in' },
                     { platform: 'Instagram', handle: '@alkebulanvoices', icon: '📷' },
-                    { platform: 'YouTube', handle: 'Alkebulan Voices', icon: '▶' },
+                    { platform: 'YouTube', handle: 'Alkébulan Voices', icon: '▶' },
                   ].map((s) => (
                     <a
                       key={s.platform}
@@ -186,7 +186,7 @@ export default function Contact() {
               <div className="bg-alkebulan-gold-light rounded-xl p-6 border border-alkebulan-gold/20">
                 <h3 className="font-heading font-bold text-lg text-alkebulan-black mb-3">Partnership Inquiries</h3>
                 <p className="text-sm text-alkebulan-gray leading-relaxed">
-                  Interested in collaborating with Alkebulan Voices? Whether you're a university, media organization, NGO, or corporate partner — we'd love to explore opportunities together.
+                  Interested in collaborating with Alkébulan Voices? Whether you're a university, media organization, NGO, or corporate partner — we'd love to explore opportunities together.
                 </p>
                 <p className="text-sm text-alkebulan-gold font-semibold mt-3">
                   Select "Partnership / Collaboration" in the form to get started.

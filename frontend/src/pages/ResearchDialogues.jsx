@@ -1,6 +1,5 @@
 import { useState, useMemo } from 'react';
 import { useScrollReveal } from '../hooks/useScrollReveal';
-import SectionHeader from '../components/common/SectionHeader';
 import ProfileCard from '../components/common/ProfileCard';
 import FilterBar from '../components/common/FilterBar';
 import { researchers, researchFields } from '../data/placeholder';
@@ -32,10 +31,10 @@ export default function ResearchDialogues() {
         </div>
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">
-            Research <span className="text-alkebulan-green">Dialogues</span>
+            Research <span className="text-alkebulan-gold">Dialogues</span>
           </h1>
           <p className="text-lg text-gray-300 max-w-2xl mx-auto leading-relaxed">
-            Explore the work of African researchers and academicians shaping knowledge across disciplines — from literature to artificial intelligence.
+            Explore the work of African researchers and academics shaping knowledge across disciplines — from literature to artificial intelligence.
           </p>
         </div>
       </section>

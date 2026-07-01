@@ -14,7 +14,7 @@ export default function About() {
         </div>
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
           <h1 className="font-heading text-4xl sm:text-5xl lg:text-6xl font-bold text-white mb-6">
-            About <span className="text-alkebulan-gold">Alkebulan</span> Voices
+            About <span className="text-alkebulan-gold">Alkébulan</span> Voices
           </h1>
           <p className="text-lg lg:text-xl text-gray-300 leading-relaxed max-w-3xl mx-auto">
             {siteInfo.mission}
@@ -29,7 +29,7 @@ export default function About() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div className="reveal">
               <h2 className="font-heading text-3xl lg:text-4xl font-bold text-alkebulan-black mb-4">
-                The Name <span className="text-alkebulan-green">"Alkebulan"</span>
+                The Name <span className="text-alkebulan-green">"Alkébulan"</span>
               </h2>
               <div className="h-1 w-16 rounded-full bg-alkebulan-gold mb-6" />
               <p className="text-alkebulan-gray leading-relaxed text-lg">
@@ -64,7 +64,7 @@ export default function About() {
           <div className="reveal">
             <SectionHeader
               title="The Team"
-              subtitle="Meet the people behind Alkebulan Voices."
+              subtitle="Meet the people behind Alkébulan Voices."
             />
           </div>
           <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">

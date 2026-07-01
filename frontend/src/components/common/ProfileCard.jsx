@@ -30,7 +30,7 @@ export default function ProfileCard({
             <h3 className="font-heading text-lg font-bold text-alkebulan-black truncate">{name}</h3>
             <p className="text-sm text-alkebulan-gray font-body">{subtitle}</p>
             {country && (
-              <p className="text-xs text-alkebulan-gold font-semibold mt-0.5">{country}</p>
+              <p className="text-xs sm:text-sm text-alkebulan-gold font-semibold mt-0.5">{country}</p>
             )}
           </div>
         </div>
